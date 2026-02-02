@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Filtros</title>
+    <style>
+        body{
+            background-color: grey;
+            margin: 20px
+        }
+
+        .box{
+            width: 500px;
+            height: 500px;
+            border: 2px solid black;
+            background: url("img/Imagen1.jpg");
+            background-size: cover;
+            filter: blur(5px);
+            filter: grayscale(100%);
+            filter: brightness(0.6);
+            filter: contrast(150%);
+            filter: drop-shadow(8px 16px 20px blue);
+            filter: hue-rotate(56deg);
+            filter: invert();
+            filter: sepia();
+            filter: grayscale(100%) contrast(180%) inver();
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box">
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Dignissimos, voluptatum.</p>
+    </div>
+
+    <img src="./img/Imagen1.jpg" alt="">
+
+</body>
+</html>

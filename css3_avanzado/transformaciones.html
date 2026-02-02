@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transformaciones</title>
+    <style>
+        body{
+            background-color: grey;
+            margin: 20px;
+        }
+
+        .box{
+            background-color: white;
+            width: 300px;
+            height: 300px;
+            transition: all 2s ease;
+        }
+
+        .box:hover{
+            transform: translate(50px,100px);
+            transform: rotate(35deg);
+            transform: scale(1.2);
+            transform: skew(25deg); 
+            transform: translate3d(100px, 80px, 90px);
+            transform: skew(25deg, 25deg);
+            transform: translate(100px, 100px) rotate(35deg) scale(1.2) skew(25deg);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+.caja{
+    font-size: 12px;
+}
+
+.caja h2{
+    font-size: 4em;
+}
+
+.caja p{
+    font-size: 2em;
+    padding: 1em;
+}

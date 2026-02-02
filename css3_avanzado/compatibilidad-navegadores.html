@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compartibilidad entre navegadores</title>
+    <style>
+        body{
+            margin: 20px;
+        }
+
+        .box{
+            width: 500px;
+            height: 500px;
+            background-color: brown;
+            /* Especificacion estandar */
+            border-radius: 50px;
+            /* El prefijo -webkit es una especificacion para Chrome y safari
+            El prefijo -moz es una especificacion para Firefox
+            El prefijo -ms es una especificacion para Internet Explorer*/
+            -webkit-border-radius: 50px;
+            -moz-border-radius: 50px;
+            -ms-border-radius: 50px;
+
+
+        }
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

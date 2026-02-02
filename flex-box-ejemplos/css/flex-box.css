@@ -1,0 +1,106 @@
+.container{
+    background-color: khaki;
+    padding: 5px;
+    border: 1px solid black;
+    height: 400px;
+    /* display: flex; Activa el modelo flexbox
+    Por default, los elementos se organizan en fila */
+
+    /* main-axis es el eje principal
+    cross-axis es el eje transversal */
+
+    display: flex;
+
+    /* flex-direction -> Como organizamos los elementos en fila o row (default)
+    row: Organizan los elementos de manera horizontal de izquierda a derecha
+    row-reverse: Organizan los elementos de manera horizontal pero en orden inverso de derecha a izquierda
+    column: Organizan los elementos de manera vertical
+    column-reverse: Organizan los elementos de manera vertical pero en orden inverso
+    */
+    flex-direction: row;
+    
+    /* flex-wrap -> Por default los elementos flexbox se organizan en una sola fila o columna
+    Con flex-wrap podemos indicar que los elementos pueden ir a una nueva fila o columna si no hay espacio suficiente
+    nowrap: (default) Todos los elementos se organizan en una sola fila o columna
+    wrap: Los elementos pueden ir a una nueva fila o columna si no hay espacio suficiente
+    wrap-reverse: Los elementos pueden ir a una nueva fila o columna en orden inverso
+    */
+    flex-wrap: wrap;
+
+    /* flex-flow -> Es una forma abreviada de definir flex-direction y flex-wrap en una sola línea
+    Sintaxis: flex-flow: <flex-direction> <flex-wrap>;
+    row nowrap; -> Los elementos se organizan en una sola fila de izquierda a derecha
+    row wrap; -> Los elementos se organizan en fila de izquierda a derecha y pueden ir a una nueva fila si no hay espacio suficiente
+    column wrap-reverse; -> Los elementos se organizan en columna de abajo hacia arriba y pueden ir a una nueva columna en orden inverso
+    */
+    flex-flow: row wrap;
+
+
+    /* justify-content -> Alinea los elementos a lo largo del eje principal (main axis)
+    flex-start: (default) Alinea los elementos al inicio del contenedor
+    flex-end: Alinea los elementos al final del contenedor
+    center: Alinea los elementos en el centro del contenedor
+    space-between: Distribuye los elementos con espacio igual entre ellos
+    space-around: Distribuye los elementos con espacio igual alrededor de ellos
+    space-evenly: Distribuye los elementos con espacio igual entre ellos y en los extremos
+    */
+    justify-content: space-between;
+
+    /* align-items-> Alinea los elementos a lo largo del eje transversal (cross axis)
+    flex-start: Alinea los elementos al inicio del contenedor
+    flex-end: Alinea los elementos al final del contenedor
+    center: Alinea los elementos en el centro del contenedor
+    baseline: Alinea los elementos según su línea base de texto
+    stretch: (default) Estira los elementos para llenar el contenedor
+    */ 
+    align-items: stretch;
+
+    /* align-content -> Alinea las líneas del contenedor flexbox cuando hay espacio extra en el eje transversal
+    flex-start: Alinea las líneas al inicio del contenedor
+    flex-end: Alinea las líneas al final del contenedor
+    center: Alinea las líneas en el centro del contenedor
+    space-between: Distribuye las líneas con espacio igual entre ellas
+    space-around: Distribuye las líneas con espacio igual alrededor de ellas
+    stretch: (default) Estira las líneas para llenar el contenedor
+    */
+    align-content: space-around;
+
+    /*MANEJO INDIDUAL DE ITEMS*/
+
+    /*align-self -> Permite alinear un elemento individualmente a lo largo del eje transversal, sobrescribiendo la propiedad align-items del contenedor
+    flex-start: Alinea el elemento al inicio del contenedor
+    flex-end: Alinea el elemento al final del contenedor
+    center: Alinea el elemento en el centro del contenedor
+    baseline: Alinea el elemento según su línea base de texto
+    stretch: Estira el elemento para llenar el contenedor
+    */
+    /* align-self: flex-end; */
+
+    /* flex-grow -> Permite que un elemento crezca para llenar el espacio disponible en el contenedor flexbox
+    flex-grow: 1; El elemento puede crecer para llenar el espacio disponible
+    flex-grow: 2; El elemento puede crecer el doble que un elemento con flex-grow: 1
+    flex-grow: 0; El elemento no puede crecer
+    */
+    /* flex-grow: 1; */
+
+    /* flex-shrink -> Permite que un elemento se encoja si no hay suficiente espacio en el contenedor flexbox
+    flex-shrink: 1; (default) El elemento puede encogerse si es necesario
+    flex-shrink: 2; El elemento puede encogerse el doble que un elemento con flex-shrink: 1
+    flex-shrink: 0; El elemento no puede encogerse
+    */
+    /* flex-shrink: 1; */
+
+    /* order -> Permite cambiar el orden de los elementos dentro del contenedor flexbox
+    Los elementos se organizan por default en orden 0, podemos asignarles un valor positivo o negativo para cambiar su posición
+    */
+    /* order: 1 */
+
+}
+
+.box{
+    border: 3px solid brown;
+    font-size: 30px;
+    text-align: center;
+    margin: 15px;
+    width: 150px;
+}

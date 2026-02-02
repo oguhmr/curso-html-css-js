@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body>
+    
+    <!-- Codigo HTML de ejemplo para manipular el DOM -->
+    <h1 id="miTitulo">Hola Mundo!</h1>
+    <div id="miContenedor"></div>
+    <p id="miParrafo">Este es un párrafo sera eliminado</p>
+
+    <!-- Codigo JavaScript para manipular el DOM -->
+    <script>
+        const titulo = document.getElementById('miTitulo');
+        
+        // Cambiar el contenido del elemento
+        titulo.textContent = 'www.render.com.mx';
+        
+        // Cambiar el estilo del elemento
+        titulo.style.color = 'blue';
+        titulo.style.backgroundColor = 'lightgray';
+        titulo.style.padding = '10px';
+        titulo.style.textAlign = 'center';
+
+        //Agregar un nuevo elemento dentro del contenedor
+        const nuevoDiv = document.createElement('div');
+        nuevoDiv.textContent = 'Este es un nuevo elemento';
+
+        const contenedor = document.getElementById('miContenedor');
+        contenedor.appendChild(nuevoDiv);
+
+        //Accedder al parrafo por ID
+        const parrafo = document.getElementById('miParrafo');
+        parrafo.classList.add('resaltado');
+        parrafo.remove();
+
+    </script>
+
+</body>
+</html>

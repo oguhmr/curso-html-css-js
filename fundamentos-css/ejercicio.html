@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Alineación y Flotado</title>
+    <style>
+        /* TODO: Crea un contenedor centrado con ancho fijo y fondo claro */
+        .contenedor{
+            width: 600px;
+            margin: 0 auto;
+            background-color: #f0f0f0;
+        }
+
+        /* TODO: Crea .caja-izquierda flotada a la izquierda con ancho, fondo azul y color de texto blanco */
+        .caja-izquierda{
+            float: left;
+            width: 200px;
+            background-color: blue;
+            color: white;
+        }
+
+        /* TODO: Crea .caja-derecha flotada a la derecha con ancho, fondo verde y color de texto blanco */
+        .caja-derecha{
+            float: right;
+            width: 200px;
+            background-color: green;
+            color: white;
+        }
+
+        /* TODO: Crea .contenido que limpie los flotados y tenga fondo blanco */
+        .contenido{
+            overflow: hidden;
+            background-color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="contenedor">
+        <div class="caja-izquierda">Caja Izquierda</div>
+        <div class="caja-derecha">Caja Derecha</div>
+        <div class="contenido">
+            <p>Este contenido está centrado y despeja los elementos flotados.</p>
+        </div>
+    </div>
+</body>
+</html>

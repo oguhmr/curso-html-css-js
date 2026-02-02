@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animaciones y fotogramas</title>
+    <style>
+        body{
+            background-color: grey;
+            margin: 20px;
+        }
+
+        .box{
+            background: white;
+            width: 250px;
+            height: 250px;
+            position: relative;
+            top: 0;
+            left: 0;
+            /* animation-name: animacion1;
+            animation-duration: 2s;
+            animation-iteration-count: 3;
+            animation-fill-mode: forwards;
+            animation-delay: 1s;
+            animation-direction: alternate;
+            animation-timing-function: ease-in-out; */
+            animation: animacion1 2s 3 alternate ease-in-out 1s forwards;
+
+        }   
+
+        /* @keyframes animacion1{
+            from{
+                top: 0;
+            }
+            to{
+                width: 600px;
+                background-color: blue;
+                top: 300px;
+            }
+        } */
+
+        @keyframes animacion1{
+
+            25%{
+                top: 0;
+                left: 300px;
+                background-color: red;
+                border-radius: 50% 0 0 0;
+            }
+            50%{
+                top: 300px;
+                left: 300px;
+                background-color: blue;
+                border-radius: 50% 50% 0 0;
+            }
+            75%{
+                top: 300px;
+                left: 0;
+                background-color: brown;
+                border-radius: 50% 50% 50% 0;
+            }
+            100%{
+                top: 0;
+                left: 0;
+                background-color: green;
+                border-radius: 50% 50% 50% 50%;
+            }
+        }
+
+        /* Para realizar animaciones con fotogramas, utilizamos la regla @keyframes seguida del nombre de la animación.
+        Dentro de las llaves, definimos los fotogramas utilizando porcentajes o las palabras clave from (0%) y to (100%).
+        Cada fotograma define un estado específico de la animación. */
+
+        
+
+
+
+    </style>
+</head>
+<body>
+    <div class="box">
+
+    </div>
+</body>
+</html>

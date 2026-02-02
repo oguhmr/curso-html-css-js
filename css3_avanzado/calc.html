@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funcion Calc()</title>
+    <style>
+        /* La función calc() en CSS permite realizar cálculos matemáticos para definir valores de propiedades CSS. Esto es útil para crear diseños flexibles y adaptativos. */
+        :root{
+            --ancho-caja: 200px;
+            --alto-caja: 500px;
+            --margen-caja: 20px;
+        }
+
+        body{
+            color: aliceblue;
+        }
+
+        .container{
+            background-color: brown;
+            /* width: 300px; */
+            width: calc(50% - 100px);
+            height: 200px;
+        }
+
+        .box{
+            background-color: violet;
+            width: calc(var(--ancho-caja) + 150px);
+            height: var(--alto-caja);
+            margin-right: var(--margen-caja)
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Lorem ipsum dolor sit amet.</h1>
+    </div>
+    <div class="box">
+
+    </div>
+</body>
+</html>

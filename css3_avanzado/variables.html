@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables CSS</title>
+    <style>
+
+        /* Varible global
+        Se pueden definir el como :root o html, pero el mas recomendable es :root */
+        :root{
+            --tamano-letra: 20px;
+        }
+
+        .box{
+            /* Variable local */
+            --fondo-purpre: purple;
+            background: var(--fondo-purpre);
+            font-size: var(--tamano-letra);
+        }
+
+        /* En el caso de media queries, las variables se pueden redefinir */
+        @media (max-width: 600px){
+            :root{
+                --tamano-letra: 16px;
+            }
+            .box{
+                font-size: var(--tamano-letra);
+            }
+        }   
+
+
+    </style>
+</head>
+<body>
+    <div class="box">Lorem ipsum dolor sit amet.</div>
+</body>
+</html>

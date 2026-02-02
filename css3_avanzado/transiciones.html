@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transiciones</title>
+    <style>
+        body{
+            background-color: gray;
+            margin: 20px;
+        }
+
+        .box{
+            background-color: white;;
+            width: 200px;
+            height: 200px;
+            /* transition-property: background;
+            transition-duration: 2s;
+            transition-delay: 2s;
+            transition-timing-function: ease-in-out; */
+            /* transition: background, width, border-radius 2s ease-in-out; */
+            transition: all 2s ease-in-out;
+        }
+
+        .box:hover{
+            background-color: brown;
+            width: 400px;
+            border-radius: 50px;
+            box-shadow: 12px 12px 5px black;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+</body>
+</html>

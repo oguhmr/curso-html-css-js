@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Scrit Interno</title>
+
+    <!-- Codigo JavaScript interno -->
+    <!-- <script>
+        function saludar() {
+            alert("Hola desde la funcion saludar");
+        }
+    </script> -->
+
+</head>
+<body>
+    <div class="saludo"></div>
+    <h1>Ejemplo de JavaScript Interno</h1>
+    <button onclick="saludar()">Haz clic para saludar</button>    
+    <br>
+    <button onclick="mostrarAlerta()">Haz click</button>
+    <br>
+    <button id="btnClick2">Haz click 2</button>
+    <br>
+    <button id="btnClick3">Haz click 3</button>
+    <br>
+    <input type="text" id="miInput">
+    <br>
+    <input type="text" id="miInput2">
+    <br>
+
+    <script src="js/script.js"></script>
+    <script>
+       let edad = 18;
+       let mensaje = (edad >= 18) ? 'Eres mayor de edad' : 'Eres menor de edad';
+       console.log(mensaje); // 'Eres mayor de edad'
+       document.write("<br>");
+       document.write("Resultado: " + mensaje + "<br>");
+
+        function mostrarAlerta() {
+            alert('¡Has hecho clic en el botón!');
+        }
+    </script>
+
+</body>
+</html>

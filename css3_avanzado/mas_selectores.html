@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mas selectores</title>
+    <Style>
+        /* Se selccionan todos las etiquetas div que dentro tenga un parrafo
+        sin importan si es hijo directo o no
+        div p{
+            background-color: lightblue;
+        } */
+        div > p{
+            background-color: lightblue;
+        }
+
+        /* Selecciona el parrafo que este inmediatamente despues de un div */
+        div + p{
+            background-color: green;
+        }
+
+        /* Selector de hermanos generales */
+        ul~p{
+            background-color: blue;
+        }
+        
+        /* Selector por atributo */
+        a[target]{
+            background-color: turquoise;
+        }
+
+        /* Selector por atributo y valor */
+        input[type="text"], input[type="password"]{
+            width: 100%;
+            margin: 5px 0;
+        }
+
+
+        /*Selector de estilos con nth-child*/
+        li{
+            padding: 0.25rem;
+            margin: 0.25rem;
+            list-style: none;
+            font-size: 1.24rem
+        }
+
+        /*Seleccionar el primer elemento de la lista*/
+        li:first-child{
+            background-color: lightgray;
+        }
+
+
+         /*Seleccionar el primer elemento de la lista*/
+        li:first-child{
+            background-color: lightgray;
+        }
+
+        /*Seleccionar por posición*/
+        li:nth-child(5){
+            background-color: lightgray;
+        }
+
+        /* Cada interbalo */
+        li:nth-child(2n + 0){
+            background-color: darkcyan;
+        }
+
+        /* Selceccion por impar */
+        li:nth-child(odd){
+            background-color: chocolate;
+        }
+
+        /* Selceccion por par */
+        li:nth-child(event){
+            background-color: darkorchid;
+        }
+
+
+
+    </Style>
+</head> 
+<body>
+    <div>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Rerum, quia.</p>
+        <ul>
+            <li>Item 1</li>
+            <li> <p>Lorem ipsum dolor sit amet.</p> </li>
+            <li>Item 3</li>
+        </ul>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+    </div>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ullam, vel.</p>
+
+    <a href="#">Pagína 1</a>
+    <a href="#">Pagina 2</a>
+    <a href="https://www.google.com" target="_blank">Google</a>
+    <br>
+    <form>
+        <input type="text" placeholder="Nombre">
+        <input type="password" placeholder="Contraseña">
+        <input type="subit" value="Enviar">
+    </form>
+    <br>
+    <ul>
+        <li>Item1</li>
+        <li>Item2</li>
+        <li>Item3</li>
+        <li>Item4</li>
+        <li>Item5</li>
+        <li>Item6</li>
+        <li>Item7</li>
+        <li>Item8</li>
+        <li>Item9</li>
+        <li>Item10</li>
+        <li>Item11</li>
+        <li>Item12</li>
+        <li>Item13</li>
+        <li>Item14</li>
+        <li>Item15</li>
+        <li>Item16</li>
+        <li>Item17</li>
+        <li>Item18</li>
+        <li>Item19</li>
+        <li>Item20</li>
+    </ul>
+
+</body>
+</html>

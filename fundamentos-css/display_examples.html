@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Ejemplos de display</title>
+    <link rel="stylesheet" href="css/display_examples.css">
+</head>
+<body>
+    <main>
+        <h1>Comparación de valores de <code>display</code></h1>
+        <p class="intro">En cada ejemplo se muestra el comportamiento típico de un valor de <code>display</code>. Mira cómo afectan el flujo, ancho/alto y alineación.</p>
+
+        <section class="example">
+            <h2>block</h2>
+            <p>Elementos de tipo <code>block</code> ocupan todo el ancho disponible y empiezan en nueva línea.</p>
+            <div class="box block">Caja (display: block)</div>
+            <div class="box block">Otra caja (block)</div>
+        </section>
+
+        <section class="example">
+            <h2>inline</h2>
+            <p>Elementos <code>inline</code> no respetan ancho/alto y se colocan en línea con el texto.</p>
+            <p>Texto antes <span class="box inline">inline</span> texto después <span class="box inline">otra inline</span>.</p>
+        </section>
+
+        <section class="example">
+            <h2>inline-block</h2>
+            <p><code>inline-block</code> se comporta como inline pero respeta ancho y alto.</p>
+            <div class="box inline-block">inline-block</div>
+            <div class="box inline-block">inline-block ancho fijo</div>
+        </section>
+
+        <section class="example">
+            <h2>none</h2>
+            <p><code>display: none</code> oculta el elemento (no ocupa espacio en el flujo).</p>
+            <div class="box none">Oculto (no visible)</div>
+            <div class="box block">Caja después (verifica que el elemento oculto no ocupa espacio)</div>
+        </section>
+
+        <section class="example">
+            <h2>flex y inline-flex</h2>
+            <p>Flexbox permite distribuir elementos dentro de un contenedor con control del eje principal y transversal.</p>
+            <div class="flex-container">
+                <div class="box flex">1</div>
+                <div class="box flex">2</div>
+                <div class="box flex">3</div>
+            </div>
+            <p>También existe <code>inline-flex</code>, que no crea un bloque completo y puede colocarse en línea.</p>
+            <div class="inline-flex-container">
+                <div class="box flex small">A</div>
+                <div class="box flex small">B</div>
+                <div class="box flex small">C</div>
+            </div>
+        </section>
+
+        <section class="example">
+            <h2>grid y inline-grid</h2>
+            <p>CSS Grid organiza contenido en filas y columnas.</p>
+            <div class="grid-container">
+                <div class="box grid">1</div>
+                <div class="box grid">2</div>
+                <div class="box grid">3</div>
+                <div class="box grid">4</div>
+            </div>
+            <p>El valor <code>inline-grid</code> tiene comportamiento análogo a <code>grid</code> pero en línea.</p>
+        </section>
+
+        <section class="example">
+            <h2>table / table-row / table-cell</h2>
+            <p>Valores tipo tabla permiten comportamientos similares a elementos de tablas HTML.</p>
+            <div class="table">
+                <div class="table-row">
+                    <div class="table-cell">Celda A</div>
+                    <div class="table-cell">Celda B</div>
+                </div>
+                <div class="table-row">
+                    <div class="table-cell">Celda C</div>
+                    <div class="table-cell">Celda D</div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+        <footer>
+            <p>Tip: prueba cambiar estilos en el inspector del navegador para ver efectos en tiempo real.</p>
+        </footer>
+    </main>
+</body>
+</html>

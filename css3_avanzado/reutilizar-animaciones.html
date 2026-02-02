@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reutilzar Animaciones</title>
+    <style>
+        body{
+            background-color: grey;
+            margin: 20px;
+        }
+
+        .box{
+            width: 200px;
+            height: 200px;
+            background-color: violet;
+            animation-name: rotar1;
+            animation-duration: 3s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate-reverse;
+            animation-timing-function: ease-in-out;
+        }
+
+        @keyframes rotar1{
+            from{
+                transform: rotate(0deg);
+            }to{
+                transform: rotate(360deg);
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ad, necessitatibus?</p>
+</body>
+</html>
