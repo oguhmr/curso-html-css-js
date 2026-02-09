@@ -1,2 +1,49 @@
+* {
+  padding: 0;
+  margin: 0; }
+
 body {
-  color: green; }
+  background: #333;
+  color: #f4f4f4;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6; }
+
+header {
+  background: #f4f4f4;
+  color: #333;
+  padding: 1rem; }
+  header h1 {
+    text-align: center;
+    text-decoration: underline; }
+
+.article {
+  padding: 4rem;
+  /*a{
+        color: $color-claro;
+        &:hover{
+            color: darkblue;
+        }
+    }*/ }
+  .article h3 {
+    font-size: 2rem; }
+  .article p {
+    font-size: 1.2rem; }
+  .article-a {
+    background-color: blue; }
+  .article-b {
+    background-color: orange; }
+
+/* Herencia */
+.btn-claro, .btn-oscuro {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  margin: 1rem 2rem; }
+
+.btn-claro {
+  background-color: #cccccc; }
+
+.btn-oscuro {
+  background-color: #191919; }
